@@ -1,0 +1,53 @@
+{
+    "plugin":  {
+                   "version":  "0.1.0",
+                   "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/v0.1.0/All3Drums-Setup-0.1.0.exe"
+               },
+    "kits":  [
+                 {
+                     "id":  "marc-vilalta",
+                     "artist":  "Marc Vilalta",
+                     "name":  "DW",
+                     "rev":  4,
+                     "size":  3435558,
+                     "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/marc-vilalta-v4.zip",
+                     "sha256":  "e3eb8c5fa0e42b106be7389066a7f80c96b3927bd2f028a8dcf3fe82c379eff4"
+                 },
+                 {
+                     "id":  "marc-vilalta-tama",
+                     "artist":  "Marc Vilalta",
+                     "name":  "Tama",
+                     "rev":  3,
+                     "size":  817,
+                     "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/marc-vilalta-tama-v3.zip",
+                     "sha256":  "760650721b8dd117a86f606b1c3fbdd083a81ce0eea010378b6fae451e1de2dd"
+                 },
+                 {
+                     "id":  "jaume-tama",
+                     "artist":  "Jaume",
+                     "name":  "Tama",
+                     "rev":  1,
+                     "size":  641,
+                     "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/jaume-tama-v1.zip",
+                     "sha256":  "ef8666fcd378e9b9757226c89a806b028c0df69a0f7afc0745984d2192daccf6"
+                 },
+                 {
+                     "id":  "nate-smith",
+                     "artist":  "Nate Smith",
+                     "name":  "Ludwig",
+                     "rev":  1,
+                     "size":  685,
+                     "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/nate-smith-v1.zip",
+                     "sha256":  "e8d944482b71f4b1cf88896c39871f6c1478fcb88133e75942626b626849732a"
+                 },
+                 {
+                     "id":  "benny-greb",
+                     "artist":  "Benny Greb",
+                     "name":  "Sonor",
+                     "rev":  1,
+                     "size":  741,
+                     "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/benny-greb-v1.zip",
+                     "sha256":  "5fb0cff319e4a45fc88b04145a31765203572c85e8d634a2b259839e5192aca8"
+                 }
+             ]
+}
