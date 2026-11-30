@@ -11,7 +11,7 @@
                      "rev":  4,
                      "size":  3435558,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/marc-vilalta-v4.zip",
-                     "sha256":  "e3eb8c5fa0e42b106be7389066a7f80c96b3927bd2f028a8dcf3fe82c379eff4"
+                     "sha256":  "d947611803b3b3291f359b0b524d3ad96ecd480eec7d7783da988fd1ebf9aa64"
                  },
                  {
                      "id":  "marc-vilalta-tama",
@@ -20,7 +20,7 @@
                      "rev":  3,
                      "size":  817,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/marc-vilalta-tama-v3.zip",
-                     "sha256":  "760650721b8dd117a86f606b1c3fbdd083a81ce0eea010378b6fae451e1de2dd"
+                     "sha256":  "72db567a4813119607215921a850c94f8e9ed6bcdeebf8e4bb061363890def8b"
                  },
                  {
                      "id":  "jaume-tama",
@@ -29,7 +29,7 @@
                      "rev":  1,
                      "size":  641,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/jaume-tama-v1.zip",
-                     "sha256":  "ef8666fcd378e9b9757226c89a806b028c0df69a0f7afc0745984d2192daccf6"
+                     "sha256":  "339a46543653c5338a36f2946f522a40f30533b94556b2b8c2d2c7e0aa75e1de"
                  },
                  {
                      "id":  "nate-smith",
@@ -38,7 +38,7 @@
                      "rev":  1,
                      "size":  685,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/nate-smith-v1.zip",
-                     "sha256":  "e8d944482b71f4b1cf88896c39871f6c1478fcb88133e75942626b626849732a"
+                     "sha256":  "325d09efc83e60dd19d663df7596fbe43ded258ee9ead59031ef370895227590"
                  },
                  {
                      "id":  "benny-greb",
@@ -47,7 +47,7 @@
                      "rev":  1,
                      "size":  741,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/benny-greb-v1.zip",
-                     "sha256":  "5fb0cff319e4a45fc88b04145a31765203572c85e8d634a2b259839e5192aca8"
+                     "sha256":  "3769df172903a85c8989687759b97eb056b59bed2e60d3a32d8436a6f943e3e2"
                  }
              ]
 }
