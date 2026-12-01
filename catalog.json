@@ -1,7 +1,7 @@
 {
     "plugin":  {
-                   "version":  "0.1.0",
-                   "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/v0.1.0/All3Drums-Setup-0.1.0.exe"
+                   "version":  "0.2.0",
+                   "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/v0.2.0/All3Drums-Setup-0.2.0.exe"
                },
     "kits":  [
                  {
@@ -11,7 +11,7 @@
                      "rev":  5,
                      "size":  1095543,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/marc-vilalta-v5.zip",
-                     "sha256":  "867ba2d8a5fbd8c4aa367fc2774324d795fe645cec834e91f9079b48c4202c77"
+                     "sha256":  "40c27a6ddc94e2a77c0132aa451ea84f78cd060a856016273c4e1be3767feca6"
                  },
                  {
                      "id":  "marc-vilalta-tama",
@@ -20,7 +20,7 @@
                      "rev":  4,
                      "size":  20918,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/marc-vilalta-tama-v4.zip",
-                     "sha256":  "6192bfc66ce9ceb93efa4a22ab8be1a9d2bfad37be872625982a536fa4d14747"
+                     "sha256":  "fe50fc8137aa0bdc80a8c1e327a43a8a4bb22b998f62835012cb7e702d4600a0"
                  },
                  {
                      "id":  "marc-vilalta-smooth",
@@ -29,7 +29,7 @@
                      "rev":  2,
                      "size":  703,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/marc-vilalta-smooth-v2.zip",
-                     "sha256":  "0ee2a40f6e8d096cfc7f689a3bdf96672bb1ab6d13e44933baf8908e355b49de"
+                     "sha256":  "8e71a49315bff7ac045ca7fdbf9251a3c4b28d59d9e0d3794c2afda5403c2f3d"
                  },
                  {
                      "id":  "jaume-tama",
@@ -38,7 +38,7 @@
                      "rev":  1,
                      "size":  641,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/jaume-tama-v1.zip",
-                     "sha256":  "23d9d961de531738a1ea4153546002801c4ee1efb81d7f26425e69f4f48efb0d"
+                     "sha256":  "f5c150a41212903f9546887d2aab9c24c11740c5b80fabb6ae777c0302f78304"
                  },
                  {
                      "id":  "nate-smith",
@@ -47,7 +47,7 @@
                      "rev":  1,
                      "size":  685,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/nate-smith-v1.zip",
-                     "sha256":  "3f660c8949b21ab5de6bad76de44b8f70dcb4b563493ac628923bcc803d630c5"
+                     "sha256":  "ff046464aa6397791394b852cbcf9472bdca2455a25ff17b105356d22dbf851f"
                  },
                  {
                      "id":  "benny-greb",
@@ -56,7 +56,7 @@
                      "rev":  2,
                      "size":  339723,
                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/baterias/benny-greb-v2.zip",
-                     "sha256":  "1bbfdaf9f136d19025cdd694c2f883913daef67dcf1b29bd05cc30afa74927df"
+                     "sha256":  "198c791eab8bf2bce2b4579bb4e472bda7e9bc2ca2f9bab3c3e31283378fb79c"
                  }
              ]
 }
