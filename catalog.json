@@ -5,7 +5,7 @@
                },
     "pluginMac":  {
                       "version":  "0.2.0",
-                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/releases/download/v0.2.0/All3Drums-0.2.0-Mac.pkg"
+                      "url":  "https://github.com/marcvilalta/All3Drums-descargas/raw/main/mac/All3Drums-0.2.0-Mac.pkg"
                   },
     "kits":  [
                  {
